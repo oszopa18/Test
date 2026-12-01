@@ -1,23 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Pages Test</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#315845">
+  <title>Garden Hub — mój ogród</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/botanical.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
+  <div id="sidebarSlot" data-partial="sidebar"></div>
 
-    <div class="container">
-        <h1>🚀 GitHub Pages działa!</h1>
-        <p>Jeśli widzisz tę stronę, deploy zakończył się sukcesem.</p>
-        <p id="date"></p>
+  <main class="main">
+    <div id="headerSlot" data-partial="header"></div>
+    <div class="content">
+      <div id="todaySlot" data-partial="today"></div>
+      <div id="tasksSlot" data-partial="tasks"></div>
+      <div id="calendarSlot" data-partial="calendar"></div>
+      <div id="gallerySlot" data-partial="gallery"></div>
     </div>
+  </main>
 
-    <script>
-        document.getElementById("date").textContent =
-            "Aktualna data: " + new Date().toLocaleString("pl-PL");
-    </script>
+  <div id="modalsSlot" data-partial="modals"></div>
 
+  <script src="js/partials.js"></script>
 </body>
 </html>
